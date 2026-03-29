@@ -1,0 +1,68 @@
+name: geometri_olcer
+description: Professional 3D geometry measurement app using phone sensors
+publish_to: 'none'
+version: 1.0.4+4
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+  get_it: ^7.6.4
+
+  # Sensörler
+  sensors_plus: ^4.0.2
+  flutter_compass: ^0.8.0
+  geolocator: ^10.1.0
+  camera: ^0.10.5
+  light_sensor: ^3.0.2
+  noise_meter: ^4.0.0
+
+  # İzinler
+  permission_handler: ^11.0.1
+
+  # Veri Saklama
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+
+  # UI
+  cupertino_icons: ^1.0.6
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.3
+
+  # Utils
+  intl: ^0.18.1  # Tarih formatı
+  uuid: ^4.2.1   # Benzersiz ID
+
+  google_mobile_ads: ^5.1.0 # Reklamlar için
+  flutter_animate: ^4.5.0    # Kolay ve şık animasyonlar için
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  mockito: ^5.4.4           # Test için mock
+  build_runner: ^2.4.7      # Code generation
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+
+flutter_native_splash:
+  color: "#000000"
+  image: "assets/icons/splash.png"
+  android_12:
+    image: "assets/icons/splash.png"
+    color: "#000000"
